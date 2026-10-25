@@ -1,0 +1,27 @@
+# 构建依赖与产物（npm install / build 后生成）
+electron/node_modules/
+electron/dist/
+
+# 网关二进制（约 160MB，超过 GitHub 100MB 单文件上限，按 README 步骤下载）
+new-api
+new-api-*
+new-api.exe
+
+# 本地数据与密钥 —— 绝不入库（含渠道密钥/令牌/会话密钥）
+.env
+one-api.db
+one-api.db-shm
+one-api.db-wal
+*.db
+*.db-shm
+*.db-wal
+session_secret*
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# 临时文件
+*.tmp
+/tmp/
